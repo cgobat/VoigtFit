@@ -159,7 +159,7 @@ for ion, comp in dataset.components.items():
 # ---------------------------------------------------------------------------
 
 # -- Fit the dataset:
-popt, chi2 = dataset.fit(verbose=True, plot=False, factor=10.)
+popt, chi2 = dataset.fit(verbose=True, factor=10.)
 
 dataset.plot_fit(filename=dataset.name)
 
