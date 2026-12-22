@@ -23,10 +23,6 @@ from VoigtFit import terminal_attributes as term
 from VoigtFit import voigt
 from VoigtFit.regions import load_lsf
 
-plt.rcParams['lines.linewidth'] = 1.0
-plt.rcParams['font.family'] = 'Arial'
-
-
 valid_kwargs = list(Line2D.properties(Line2D([0], [0])).keys())
 valid_kwargs += ['ymin', 'ymax', 'ls', 'lw']
 
